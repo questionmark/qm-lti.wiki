@@ -5,10 +5,10 @@ QM-LTI is currently developed using the following branching model:
 
 ## Branches:
 
-• [release-x] for release versions (eg. release-2.0.0 for last qm-lti release).
-• [master] for successful/merged changes to be consolidated before release branch.
-• [develop] for development versions – used for QA/testing. Includes development-specific configurations.
-• [features/x] and [hotfix-x] for features and hotfixes specifically. Features are branched from [develop] and hotfixes are branched from [master]. 
+* [release-x] for release versions (eg. release-2.0.0 for last qm-lti release).
+* [master] for successful/merged changes to be consolidated before release branch.
+* [develop] for development versions – used for QA/testing. Includes development-specific configurations.
+* [features/x] and [hotfix-x] for features and hotfixes specifically. Features are branched from [develop] and hotfixes are branched from [master]. 
 
 ## Development Pattern:
 
