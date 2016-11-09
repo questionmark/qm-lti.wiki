@@ -1,1 +1,1 @@
-[LTI Tool Consumers Compatibility](http://ltiapps.net/LTI_Tool_Consumers.pdf)
+[LTI Tool Consumers Compatibility Chart](http://ltiapps.net/LTI_Tool_Consumers.pdf)
