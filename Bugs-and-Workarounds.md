@@ -1,5 +1,3 @@
-# Bugs and Workarounds
-
 The following are known bugs / issues that were found in development, as well as ways to mitigate them:
 
 * **Path connects to previous build**: Make sure IIS_IUSRS are allowed full control in C:/Windows/temp.
