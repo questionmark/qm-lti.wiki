@@ -1,4 +1,4 @@
-Bugs and Workarounds
+# Bugs and Workarounds
 
 The following are known bugs / issues that were found in development, as well as ways to mitigate them:
 
