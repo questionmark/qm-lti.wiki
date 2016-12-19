@@ -1,6 +1,3 @@
-# Git Branching Model
-
-
 QM-LTI is currently developed using the following branching model:
 
 ## Branches:
